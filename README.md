@@ -14,7 +14,7 @@
 ---
 
 ### 👨‍💻 About Me
-- 🎓 **Education:** B.Sc. in Computer Science & Engineering, Bangladesh University of Business and Technology (BUBT), 2021–2026 — **CGPA 3.75/4.00**.
+- 🎓 **Education:** B.Sc. in Computer Science & Engineering, Bangladesh University of Business and Technology (BUBT), 2023–2026 — **CGPA 3.75/4.00**.
 - 🔭 **Current Focus:** Designing high-performance RESTful APIs, scalable database schemas, and microservice architectures using **Django**, **DRF**, and **PostgreSQL**.
 - 💡 **Problem Solving:** Solved **154+ algorithmic problems** on Codeforces with a solid grip on Data Structures, Algorithms, and System Design principles.
 - 🛠️ **System Engineering:** Experienced with database indexing, query optimization, role-based access control (RBAC), and background task scheduling.
