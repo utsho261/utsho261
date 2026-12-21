@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Utsho Roy 👋</h1>
   <p><strong>Backend & Software Engineer | Python, Django, DRF, PostgreSQL | Competitive Programmer</strong></p>
-  <p>📍 Dhaka, Bangladesh • 🎓 CSE Undergraduate @ BUBT</p>
+  <p>📍 Dhaka, Bangladesh • 🎓 B.Sc. in CSE Graduate @ BUBT (CGPA 3.75/4.00)</p>
 
   <p>
     <a href="https://utsho261.github.io"><img src="https://img.shields.io/badge/Portfolio-utsho261.github.io-blue?style=flat-square&logo=google-chrome&logoColor=white" /></a>
@@ -14,6 +14,7 @@
 ---
 
 ### 👨‍💻 About Me
+- 🎓 **Education:** B.Sc. in Computer Science & Engineering, Bangladesh University of Business and Technology (BUBT), 2021–2026 — **CGPA 3.75/4.00**.
 - 🔭 **Current Focus:** Designing high-performance RESTful APIs, scalable database schemas, and microservice architectures using **Django**, **DRF**, and **PostgreSQL**.
 - 💡 **Problem Solving:** Solved **154+ algorithmic problems** on Codeforces with a solid grip on Data Structures, Algorithms, and System Design principles.
 - 🛠️ **System Engineering:** Experienced with database indexing, query optimization, role-based access control (RBAC), and background task scheduling.
