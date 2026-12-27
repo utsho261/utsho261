@@ -38,7 +38,7 @@
 | **CV Studio** | ATS-friendly resume builder with templates and PDF export | [Live App](https://utsho261.github.io/cv-builder/) · [Code](https://github.com/utsho261/cv-builder) |
 
 | **BlogHub** | Blog platform with Django, SQLite, user auth and Bootstrap 5 | [Code](https://github.com/utsho261/bloghub) |
-| **BBMS** | Blood Bank Management System — Python, MySQL, OOP, Tkinter GUI; donor registry, blood-group stock, emergency patient requests | [Code](https://github.com/utsho261/BBMS) | | **Smart Expense Tracker** | Expense tracker with Flask, MongoDB and JWT authentication | [Code](https://github.com/utsho261/smart-expense-tracker) |  | **BBMS** | Blood Bank Management System - Python, MySQL, OOP, Tkinter GUI; donor registry, blood-group stock, emergency patient requests | [Code](https://github.com/utsho261/BBMS) |
+| **BBMS** | Blood Bank Management System - Python, MySQL, OOP, Tkinter GUI; donor registry, blood-group stock, emergency patient requests | [Code](https://github.com/utsho261/BBMS) |
 | **Smart Expense Tracker** | Expense tracker with Flask, MongoDB and JWT authentication | [Code](https://github.com/utsho261/smart-expense-tracker) |
 
 ## Connect
